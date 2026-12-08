@@ -17,11 +17,6 @@ To write a program to implement the the Logistic Regression Using Gradient Desce
 
 ## Program:
 ```
-/*
-Program to implement the the Logistic Regression Using Gradient Descent.
-Developed by: RAJESH S
-RegisterNumber:  212225040329
-# -----------------------------------------
 # EXPERIMENT 6: Logistic Regression using Gradient Descent (From Scratch)
 # -----------------------------------------
 
