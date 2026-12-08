@@ -144,7 +144,6 @@ print("Prediction for new student 2 (0 = Not Placed, 1 = Placed):", y_prednew2[0
 ## Output:
 <img width="875" height="911" alt="image" src="https://github.com/user-attachments/assets/77f09dfc-c6ab-49df-be40-be566ce97dc3" />
 
-![logistic regression using gradient descent](sam.png)
 
 
 ## Result:
